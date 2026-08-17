@@ -1,0 +1,10 @@
+[package]
+name = "krk_the"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+csv = "1.4"
+rusty-money = { version = "0.5", features = ["fast"] }
+serde = { version = "1.0", features = ["derive"] }
+strum = { version = "0.28", features = ["derive"] }
